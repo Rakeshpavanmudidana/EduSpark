@@ -1,0 +1,9 @@
+# Ignore local configuration files with private API Keys
+config.py
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+
+# Ignore local streamlit configuration
+.streamlit/
